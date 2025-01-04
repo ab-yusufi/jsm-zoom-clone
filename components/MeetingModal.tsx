@@ -10,7 +10,7 @@ import { Button } from "./ui/button";
 
 interface MeetingModalProps {
     isOpen: boolean;
-    onClose: () => void;
+    onClose: () => {};
     title: string;
     className?: string;
     children?: ReactNode;

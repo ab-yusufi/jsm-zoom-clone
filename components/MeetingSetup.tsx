@@ -8,6 +8,7 @@ const MeetingSetup = ({ setIsSetupComplete }: {
 }) => {
 
     const [isMicCamToggledOn, setIsMicCamToggledOn] = useState(false);
+    const [joinText, setJoinText] = useState("Join Meeting");
 
     const call = useCall();
 
@@ -44,11 +45,12 @@ const MeetingSetup = ({ setIsSetupComplete }: {
             <Button
                 className="rounded-md bg-green-500 px-4 py-2.5"
                 onClick={() => {
+                    setJoinText("Joining...")
                     call.join();
                     setIsSetupComplete(true);
                 }}
             >
-                Join Meeting
+                {joinText}
             </Button>
         </div>
     )
