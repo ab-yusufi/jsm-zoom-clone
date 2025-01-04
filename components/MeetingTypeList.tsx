@@ -28,6 +28,8 @@ const MeetingTypeList = () => {
     const { toast } = useToast();
 
     const createMeeting = async () => {
+        console.log(callDetails)
+        console.log(setValues)
         setButtonText("Creating...Please Wait");
         if (!client || !user) return;
 

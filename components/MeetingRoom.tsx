@@ -1,5 +1,5 @@
 import { cn } from "@/lib/utils";
-import { CallControls, CallParticipantListing, CallParticipantsList, PaginatedGridLayout, SpeakerLayout } from "@stream-io/video-react-sdk";
+import { CallControls, CallParticipantsList, PaginatedGridLayout, SpeakerLayout } from "@stream-io/video-react-sdk";
 import { useState } from "react";
 
 type CallLayoutType = 'grid' | 'speaker-left' | 'speaker-right';
@@ -10,6 +10,7 @@ const MeetingRoom = () => {
     const CallLayout = () => {
         switch (layout) {
             case 'grid':
+                console.log(setLayout);
                 return <PaginatedGridLayout />
 
             case 'speaker-right':
