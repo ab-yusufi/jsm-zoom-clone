@@ -14,7 +14,7 @@ interface MeetingModalProps {
     title: string;
     className?: string;
     children?: ReactNode;
-    handleClick?: () => void;
+    handleClick?: () => {};
     buttonText?: string;
     image?: string;
     buttonIcon?: string;
